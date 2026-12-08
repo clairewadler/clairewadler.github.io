@@ -38,9 +38,19 @@ I will be posting my projects and assignments for the Earth Data Analytics Certi
 
 An interactive map showing the normalized black bear observations by year can be found [here](/img/bear_sightings_plot.html).
 
-<p>NDVI data showed that despite black bears being observed more often in Big Bend, average annual NDVI of the parks per year were higher in the two protected areas in Mexico. Other factors that might be causing the difference in bear observations such as water availability or land management differences could be considered in future analyses. The study area is remote, and limitations included availability of bear observation data. Incorporating other data sources should also be considered in future analyses</p>
-<embed type="text/html" src="img/NDVI_difference_BigBend.html" width="600" height="600">
+<p>NDVI data showed that despite black bears being observed more often in Big Bend, average annual NDVI of the parks per year were higher in the two protected areas in Mexico (see graph below). Other factors that might be causing the difference in bear observations such as water availability or land management differences could be considered in future analyses. The study area is remote, and limitations included availability of bear observation data. Incorporating other data sources should also be considered in future analyses</p>
+
 The full data analysis and visualizations can be explored [here](/portfolio_posts/07-fall-final-portfolio-post.html).
+
+<embed type="text/html" src="img/NDVI_difference_BigBend.html" width="600" height="600">
+
+Data Sources:
+
+UNEP-WCMC and IUCN (2026), Protected Planet: The World Database on Protected and Conserved Areas (WDPCA) [Online], November 2026, Cambridge, UK: UNEP-WCMC and IUCN. Available at: [https://www.protectedplanet.net/en](https://www.protectedplanet.net/en)
+
+GBIF.org (November 2026) GBIF Occurrence Download [https://doi.org/10.15468/dl.fp52e5](https://doi.org/10.15468/dl.fp52e5)
+
+Didan,  Kamel. (2021). MODIS/Terra Vegetation Indices 16-Day L3 Global 250m SIN Grid V061 [Data set]. NASA Land Processes Distributed Active Archive Center. [https://doi.org/10.5067/MODIS/MOD13Q1.061](https://doi.org/10.5067/MODIS/MOD13Q1.061)
 
 *Monarch Butterfly (Danaus plexippus) Annual Migration Pattern, created 10/2026*
 <p>Click the photo to explore an interactive map displaying the monarch migration during 2020</p>
